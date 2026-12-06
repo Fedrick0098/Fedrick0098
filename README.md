@@ -61,11 +61,11 @@ I’m also building **Dream in Binary**, a technology initiative focused on prac
 
 <p align="center">
   <a href="https://github.com/Fedrick0098/Website">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fedrick0098&repo=Website&hide_border=true&theme=tokyonight" alt="Website project repository card" />
+    <img src="https://raw.githubusercontent.com/Fedrick0098/Fedrick0098/main/music-player-preview.svg" width="100%" alt="Music Player project preview artwork" />
   </a>
 </p>
 
-**Website** — A personal website introducing my background, skills, and areas of expertise.  
+**Music Player** — A web-based music player interface built with HTML, CSS, and JavaScript, featuring playback controls and an interactive listening layout.  
 [Explore the source code](https://github.com/Fedrick0098/Website).
 
 ## Currently Building & Exploring
