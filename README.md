@@ -49,6 +49,38 @@ I’m also building **Dream in Binary**, a technology initiative focused on prac
 
 *Tools and technologies reflect areas I use, study, or actively explore.*
 
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Fedrick0098&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub contribution and repository statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fedrick0098&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Most used programming languages on GitHub" />
+</p>
+
+## Featured Project
+
+<p align="center">
+  <a href="https://github.com/Fedrick0098/Website">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fedrick0098&repo=Website&hide_border=true&theme=tokyonight" alt="Website project repository card" />
+  </a>
+</p>
+
+**Website** — A personal website introducing my background, skills, and areas of expertise.  
+[Explore the source code](https://github.com/Fedrick0098/Website).
+
+## Currently Building & Exploring
+
+| Project | Focus | Stage |
+|---|---|---|
+| **Dream in Binary** | Software products, AI, technology education, and digital solutions | Initiative |
+| **Blender AI Assistant** | Natural-language workflows for Blender using Python | Exploration |
+| **Tanzanian Swahili AI** | Speech recognition for Tanzanian Swahili | Research |
+| **RUCU Lost & Found** | University lost-item reporting and intelligent matching | Development |
+| **Digital Products Platform** | Website templates and admin dashboard templates | Planning |
+| **Microsoft Integrations** | Plugins and workflow integrations | Exploration |
+
+*Project stages may change as development progresses. Only public repositories are linked above.*
+
 ## Projects & Initiatives
 
 ### Dream in Binary
